@@ -1,0 +1,3 @@
+python-telegram-bot==22.8
+python-chess==1.999
+cairosvg==2.9.1
